@@ -1,50 +1,51 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.6.20)  20 JUN 2026 21:59
+This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.5) (preloaded format=xelatex 2026.6.21)  21 JUN 2026 01:29
 entering extended mode
  restricted \write18 enabled.
+ file:line:error style messages enabled.
  %&-line parsing enabled.
-**./labx.tex
-(labx.tex
-LaTeX2e <2025-11-01>
-L3 programming layer <2025-12-24>
-(F:\MiKTex\tex/latex/base\report.cls
+**d:/git/STAM-PDF-master/labx.tex
+(d:/git/STAM-PDF-master/labx.tex
+LaTeX2e <2026-06-01>
+L3 programming layer <2026-05-26>
+(D:\miktex\tex/latex/base\report.cls
 Document Class: report 2025/01/22 v1.4n Standard LaTeX document class
-(F:\MiKTex\tex/latex/base\size12.clo
+(D:\miktex\tex/latex/base\size12.clo
 File: size12.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
 )
-\c@part=\count271
-\c@chapter=\count272
-\c@section=\count273
-\c@subsection=\count274
-\c@subsubsection=\count275
-\c@paragraph=\count276
-\c@subparagraph=\count277
-\c@figure=\count278
-\c@table=\count279
+\c@part=\count273
+\c@chapter=\count274
+\c@section=\count275
+\c@subsection=\count276
+\c@subsubsection=\count277
+\c@paragraph=\count278
+\c@subparagraph=\count279
+\c@figure=\count280
+\c@table=\count281
 \abovecaptionskip=\skip49
 \belowcaptionskip=\skip50
-\bibindent=\dimen148
+\bibindent=\dimen150
 )
-(F:\MiKTex\tex/latex/tools\indentfirst.sty
+(D:\miktex\tex/latex/tools\indentfirst.sty
 Package: indentfirst 2023/07/02 v1.03 Indent first paragraph (DPC)
-) (F:\MiKTex\tex/latex/ctex\ctex.sty
-(F:\MiKTex\tex/latex/l3kernel\expl3.sty
-Package: expl3 2025-12-24 L3 programming layer (loader) 
+) (D:\miktex\tex/latex/ctex\ctex.sty
+(D:\miktex\tex/latex/l3kernel\expl3.sty
+Package: expl3 2026-05-26 L3 programming layer (loader) 
 
-(F:\MiKTex\tex/latex/l3backend\l3backend-xetex.def
-File: l3backend-xetex.def 2025-10-09 L3 backend support: XeTeX
-\g__graphics_track_int=\count280
-\g__pdfannot_backend_int=\count281
-\g__pdfannot_backend_link_int=\count282
+(D:\miktex\tex/latex/l3backend\l3backend-xetex.def
+File: l3backend-xetex.def 2026-02-18 L3 backend support: XeTeX
+\g__graphics_track_int=\count282
+\g__pdfannot_backend_int=\count283
+\g__pdfannot_backend_link_int=\count284
 ))
 Package: ctex 2022/07/14 v2.5.10 Chinese adapter in LaTeX (CTEX)
 
-(F:\MiKTex\tex/latex/ctex\ctexhook.sty
+(D:\miktex\tex/latex/ctex\ctexhook.sty
 Package: ctexhook 2022/07/14 v2.5.10 Document and package hooks (CTEX)
-) (F:\MiKTex\tex/latex/ctex\ctexpatch.sty
+) (D:\miktex\tex/latex/ctex\ctexpatch.sty
 Package: ctexpatch 2022/07/14 v2.5.10 Patching commands (CTEX)
-) (F:\MiKTex\tex/latex/base\fix-cm.sty
+) (D:\miktex\tex/latex/base\fix-cm.sty
 Package: fix-cm 2020/11/24 v1.1t fixes to LaTeX
- (F:\MiKTex\tex/latex/base\ts1enc.def
+ (D:\miktex\tex/latex/base\ts1enc.def
 File: ts1enc.def 2001/06/05 v3.0e (jk/car/fm) Standard LaTeX file
 LaTeX Font Info:    Redeclaring font encoding TS1 on input line 47.
 LaTeX Encoding Info:    Redeclaring text command \capitalcedilla (encoding TS1)
@@ -302,31 +303,31 @@ put line 193.
 LaTeX Encoding Info:    Redeclaring text symbol \textdiv (encoding TS1) on inpu
 t line 194.
 ))
-\l__ctex_tmp_int=\count283
+\l__ctex_tmp_int=\count285
 \l__ctex_tmp_box=\box53
-\l__ctex_tmp_dim=\dimen149
-\g__ctex_section_depth_int=\count284
-\g__ctex_font_size_int=\count285
+\l__ctex_tmp_dim=\dimen151
+\g__ctex_section_depth_int=\count286
+\g__ctex_font_size_int=\count287
 
-(F:\MiKTex\tex/latex/ctex/config\ctexopts.cfg
+(D:\miktex\tex/latex/ctex/config\ctexopts.cfg
 File: ctexopts.cfg 2022/07/14 v2.5.10 Option configuration file (CTEX)
 )
-(F:\MiKTex\tex/latex/ctex/engine\ctex-engine-xetex.def
+(D:\miktex\tex/latex/ctex/engine\ctex-engine-xetex.def
 File: ctex-engine-xetex.def 2022/07/14 v2.5.10 XeLaTeX adapter (CTEX)
 
-(F:\MiKTex\tex/xelatex/xecjk\xeCJK.sty
+(D:\miktex\tex/xelatex/xecjk\xeCJK.sty
 Package: xeCJK 2022/08/05 v3.9.1 Typesetting CJK scripts with XeLaTeX
 
-(F:\MiKTex\tex/latex/l3packages/xtemplate\xtemplate.sty
+(D:\miktex\tex/latex/l3packages/xtemplate\xtemplate.sty
 Package: xtemplate 2025-10-09 L3 Experimental prototype document functions
 )
-\l__xeCJK_tmp_int=\count286
+\l__xeCJK_tmp_int=\count288
 \l__xeCJK_tmp_box=\box54
-\l__xeCJK_tmp_dim=\dimen150
+\l__xeCJK_tmp_dim=\dimen152
 \l__xeCJK_tmp_skip=\skip51
-\g__xeCJK_space_factor_int=\count287
-\l__xeCJK_begin_int=\count288
-\l__xeCJK_end_int=\count289
+\g__xeCJK_space_factor_int=\count289
+\l__xeCJK_begin_int=\count290
+\l__xeCJK_end_int=\count291
 \c__xeCJK_CJK_class_int=\XeTeXcharclass1
 \c__xeCJK_FullLeft_class_int=\XeTeXcharclass2
 \c__xeCJK_FullRight_class_int=\XeTeXcharclass3
@@ -336,103 +337,103 @@ Package: xtemplate 2025-10-09 L3 Experimental prototype document functions
 \c__xeCJK_CM_class_int=\XeTeXcharclass7
 \c__xeCJK_HangulJamo_class_int=\XeTeXcharclass8
 \l__xeCJK_last_skip=\skip52
-\c__xeCJK_none_node=\count290
-\g__xeCJK_node_int=\count291
-\c__xeCJK_CJK_node_dim=\dimen151
-\c__xeCJK_CJK-space_node_dim=\dimen152
-\c__xeCJK_default_node_dim=\dimen153
-\c__xeCJK_CJK-widow_node_dim=\dimen154
-\c__xeCJK_normalspace_node_dim=\dimen155
+\c__xeCJK_none_node=\count292
+\g__xeCJK_node_int=\count293
+\c__xeCJK_CJK_node_dim=\dimen153
+\c__xeCJK_CJK-space_node_dim=\dimen154
+\c__xeCJK_default_node_dim=\dimen155
+\c__xeCJK_CJK-widow_node_dim=\dimen156
+\c__xeCJK_normalspace_node_dim=\dimen157
 \c__xeCJK_default-space_node_skip=\skip53
 \l__xeCJK_ccglue_skip=\skip54
 \l__xeCJK_ecglue_skip=\skip55
 \l__xeCJK_punct_kern_skip=\skip56
 \l__xeCJK_indent_box=\box55
-\l__xeCJK_last_penalty_int=\count292
-\l__xeCJK_last_bound_dim=\dimen156
-\l__xeCJK_last_kern_dim=\dimen157
-\l__xeCJK_widow_penalty_int=\count293
+\l__xeCJK_last_penalty_int=\count294
+\l__xeCJK_last_bound_dim=\dimen158
+\l__xeCJK_last_kern_dim=\dimen159
+\l__xeCJK_widow_penalty_int=\count295
 
 LaTeX template Info: Declaring template type 'xeCJK/punctuation' taking 0
 (template)           argument(s) on line 2396.
 
-\l__xeCJK_fixed_punct_width_dim=\dimen158
-\l__xeCJK_mixed_punct_width_dim=\dimen159
-\l__xeCJK_middle_punct_width_dim=\dimen160
-\l__xeCJK_fixed_margin_width_dim=\dimen161
-\l__xeCJK_mixed_margin_width_dim=\dimen162
-\l__xeCJK_middle_margin_width_dim=\dimen163
-\l__xeCJK_bound_punct_width_dim=\dimen164
-\l__xeCJK_bound_margin_width_dim=\dimen165
-\l__xeCJK_margin_minimum_dim=\dimen166
-\l__xeCJK_kerning_total_width_dim=\dimen167
-\l__xeCJK_same_align_margin_dim=\dimen168
-\l__xeCJK_different_align_margin_dim=\dimen169
-\l__xeCJK_kerning_margin_width_dim=\dimen170
-\l__xeCJK_kerning_margin_minimum_dim=\dimen171
-\l__xeCJK_bound_dim=\dimen172
-\l__xeCJK_reverse_bound_dim=\dimen173
-\l__xeCJK_margin_dim=\dimen174
-\l__xeCJK_minimum_bound_dim=\dimen175
-\l__xeCJK_kerning_margin_dim=\dimen176
-\g__xeCJK_family_int=\count294
-\l__xeCJK_fam_int=\count295
-\g__xeCJK_fam_allocation_int=\count296
-\l__xeCJK_verb_case_int=\count297
+\l__xeCJK_fixed_punct_width_dim=\dimen160
+\l__xeCJK_mixed_punct_width_dim=\dimen161
+\l__xeCJK_middle_punct_width_dim=\dimen162
+\l__xeCJK_fixed_margin_width_dim=\dimen163
+\l__xeCJK_mixed_margin_width_dim=\dimen164
+\l__xeCJK_middle_margin_width_dim=\dimen165
+\l__xeCJK_bound_punct_width_dim=\dimen166
+\l__xeCJK_bound_margin_width_dim=\dimen167
+\l__xeCJK_margin_minimum_dim=\dimen168
+\l__xeCJK_kerning_total_width_dim=\dimen169
+\l__xeCJK_same_align_margin_dim=\dimen170
+\l__xeCJK_different_align_margin_dim=\dimen171
+\l__xeCJK_kerning_margin_width_dim=\dimen172
+\l__xeCJK_kerning_margin_minimum_dim=\dimen173
+\l__xeCJK_bound_dim=\dimen174
+\l__xeCJK_reverse_bound_dim=\dimen175
+\l__xeCJK_margin_dim=\dimen176
+\l__xeCJK_minimum_bound_dim=\dimen177
+\l__xeCJK_kerning_margin_dim=\dimen178
+\g__xeCJK_family_int=\count296
+\l__xeCJK_fam_int=\count297
+\g__xeCJK_fam_allocation_int=\count298
+\l__xeCJK_verb_case_int=\count299
 \l__xeCJK_verb_exspace_skip=\skip57
 
-(F:\MiKTex\tex/latex/fontspec\fontspec.sty
-(F:\MiKTex\tex/latex/l3packages/xparse\xparse.sty
+(D:\miktex\tex/latex/fontspec\fontspec.sty
+(D:\miktex\tex/latex/l3packages/xparse\xparse.sty
 Package: xparse 2025-10-09 L3 Experimental document command parser
 )
 Package: fontspec 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaTeX
 
-(F:\MiKTex\tex/latex/fontspec\fontspec-xetex.sty
+(D:\miktex\tex/latex/fontspec\fontspec-xetex.sty
 Package: fontspec-xetex 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaTe
 X
-\l__fontspec_script_int=\count298
-\l__fontspec_language_int=\count299
-\l__fontspec_strnum_int=\count300
-\l__fontspec_tmp_int=\count301
-\l__fontspec_tmpa_int=\count302
-\l__fontspec_tmpb_int=\count303
-\l__fontspec_tmpc_int=\count304
-\l__fontspec_em_int=\count305
-\l__fontspec_emdef_int=\count306
-\l__fontspec_strong_int=\count307
-\l__fontspec_strongdef_int=\count308
-\l__fontspec_tmpa_dim=\dimen177
-\l__fontspec_tmpb_dim=\dimen178
-\l__fontspec_tmpc_dim=\dimen179
+\l__fontspec_script_int=\count300
+\l__fontspec_language_int=\count301
+\l__fontspec_strnum_int=\count302
+\l__fontspec_tmp_int=\count303
+\l__fontspec_tmpa_int=\count304
+\l__fontspec_tmpb_int=\count305
+\l__fontspec_tmpc_int=\count306
+\l__fontspec_em_int=\count307
+\l__fontspec_emdef_int=\count308
+\l__fontspec_strong_int=\count309
+\l__fontspec_strongdef_int=\count310
+\l__fontspec_tmpa_dim=\dimen179
+\l__fontspec_tmpb_dim=\dimen180
+\l__fontspec_tmpc_dim=\dimen181
 
-(F:\MiKTex\tex/latex/base\fontenc.sty
+(D:\miktex\tex/latex/base\fontenc.sty
 Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
 )
-(F:\MiKTex\tex/latex/fontspec\fontspec.cfg)))
-(F:\MiKTex\tex/xelatex/xecjk\xeCJK.cfg
+(D:\miktex\tex/latex/fontspec\fontspec.cfg)))
+(D:\miktex\tex/xelatex/xecjk\xeCJK.cfg
 File: xeCJK.cfg 2022/08/05 v3.9.1 Configuration file for xeCJK package
 ))
-\ccwd=\dimen180
+\ccwd=\dimen182
 \l__ctex_ccglue_skip=\skip58
 )
-\l__ctex_ziju_dim=\dimen181
+\l__ctex_ziju_dim=\dimen183
 
-(F:\MiKTex\tex/latex/zhnumber\zhnumber.sty
+(D:\miktex\tex/latex/zhnumber\zhnumber.sty
 Package: zhnumber 2022/07/14 v3.0 Typesetting numbers with Chinese glyphs
-\l__zhnum_scale_int=\count309
-\l__zhnum_tmp_int=\count310
+\l__zhnum_scale_int=\count311
+\l__zhnum_tmp_int=\count312
 
-(F:\MiKTex\tex/latex/zhnumber\zhnumber-utf8.cfg
+(D:\miktex\tex/latex/zhnumber\zhnumber-utf8.cfg
 File: zhnumber-utf8.cfg 2022/07/14 v3.0 Chinese numerals with UTF8 encoding
 ))
-(F:\MiKTex\tex/latex/ctex/scheme\ctex-scheme-chinese.def
+(D:\miktex\tex/latex/ctex/scheme\ctex-scheme-chinese.def
 File: ctex-scheme-chinese.def 2022/07/14 v2.5.10 Chinese scheme for generic (CT
 EX)
 
-(F:\MiKTex\tex/latex/ctex/config\ctex-name-utf8.cfg
+(D:\miktex\tex/latex/ctex/config\ctex-name-utf8.cfg
 File: ctex-name-utf8.cfg 2022/07/14 v2.5.10 Caption with encoding UTF-8 (CTEX)
 ))
-(F:\MiKTex\tex/latex/ctex/fontset\ctex-fontset-windows.def
+(D:\miktex\tex/latex/ctex/fontset\ctex-fontset-windows.def
 File: ctex-fontset-windows.def 2022/07/14 v2.5.10 Windows fonts definition (CTE
 X)
 
@@ -467,48 +468,48 @@ Package fontspec Info:
 (fontspec)             <->"KaiTi/OT:script=hani;language=dflt;"
 
 ))
-(F:\MiKTex\tex/latex/ctex/config\ctex.cfg
+(D:\miktex\tex/latex/ctex/config\ctex.cfg
 File: ctex.cfg 2022/07/14 v2.5.10 Configuration file (CTEX)
 )
-(F:\MiKTex\tex/latex/psnfss\times.sty
+(D:\miktex\tex/latex/psnfss\times.sty
 Package: times 2020/03/25 PSNFSS-v9.3 (SPQR) 
 )
-(F:\MiKTex\tex/latex/graphics\graphicx.sty
-Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+(D:\miktex\tex/latex/graphics\graphicx.sty
+Package: graphicx 2026-05-17 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
 
-(F:\MiKTex\tex/latex/graphics\keyval.sty
-Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+(D:\miktex\tex/latex/graphics\keyval.sty
+Package: keyval 2026-05-17 v1.15 key=value parser (DPC)
 \KV@toks@=\toks17
 )
-(F:\MiKTex\tex/latex/graphics\graphics.sty
-Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+(D:\miktex\tex/latex/graphics\graphics.sty
+Package: graphics 2026-05-17 v1.4h Standard LaTeX Graphics (DPC,SPQR)
 
-(F:\MiKTex\tex/latex/graphics\trig.sty
+(D:\miktex\tex/latex/graphics\trig.sty
 Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
 )
-(F:\MiKTex\tex/latex/graphics-cfg\graphics.cfg
+(D:\miktex\tex/latex/graphics-cfg\graphics.cfg
 File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
 )
 Package graphics Info: Driver file: xetex.def on input line 106.
 
-(F:\MiKTex\tex/latex/graphics-def\xetex.def
+(D:\miktex\tex/latex/graphics-def\xetex.def
 File: xetex.def 2025/11/01 v5.0p Graphics/color driver for xetex
 ))
-\Gin@req@height=\dimen182
-\Gin@req@width=\dimen183
+\Gin@req@height=\dimen184
+\Gin@req@width=\dimen185
 )
-(F:\MiKTex\tex/latex/float\float.sty
+(D:\miktex\tex/latex/float\float.sty
 Package: float 2001/11/08 v1.3d Float enhancements (AL)
-\c@float@type=\count311
+\c@float@type=\count313
 \float@exts=\toks18
 \float@box=\box56
 \@float@everytoks=\toks19
 \@floatcapt=\box57
 )
-(F:\MiKTex\tex/latex/setspace\setspace.sty
+(D:\miktex\tex/latex/setspace\setspace.sty
 Package: setspace 2022/12/04 v6.7b set line spacing
 )
-(F:\MiKTex\tex/latex/fancyhdr\fancyhdr.sty
+(D:\miktex\tex/latex/fancyhdr\fancyhdr.sty
 Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
 
 \f@nch@headwidth=\skip59
@@ -527,27 +528,27 @@ Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
 \f@nch@widthR=\skip72
 \@temptokenb=\toks20
 )
-(F:\MiKTex\tex/latex/wrapfig\wrapfig.sty
-\wrapoverhang=\dimen184
-\WF@size=\dimen185
-\c@WF@wrappedlines=\count312
+(D:\miktex\tex/latex/wrapfig\wrapfig.sty
+\wrapoverhang=\dimen186
+\WF@size=\dimen187
+\c@WF@wrappedlines=\count314
 \WF@box=\box58
 \WF@everypar=\toks21
 Package: wrapfig 2003/01/31  v 3.6
-) (F:\MiKTex\tex/latex/tools\array.sty
-Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
-\col@sep=\dimen186
+) (D:\miktex\tex/latex/tools\array.sty
+Package: array 2026/02/24 v2.7b Tabular extension package (FMi)
+\col@sep=\dimen188
 \ar@mcellbox=\box59
-\extrarowheight=\dimen187
+\extrarowheight=\dimen189
 \NC@list=\toks22
 \extratabsurround=\skip73
 \backup@length=\skip74
 \ar@cellbox=\box60
-) (F:\MiKTex\tex/xelatex/xunicode\xunicode.sty
+) (D:\miktex\tex/xelatex/xunicode\xunicode.sty
 File: xunicode.sty 2011/09/09 v0.981 provides access to latin accents and many 
 other characters in Unicode lower plane
 
-(F:\MiKTex\tex/latex/tipa\t3enc.def
+(D:\miktex\tex/latex/tipa\t3enc.def
 File: t3enc.def 2001/12/31 T3 encoding
 
 Package fontspec Info: 
@@ -584,7 +585,7 @@ Package fontspec Info:
 (fontspec)             YaHei/BI/OT:script=hani;language=dflt;"
 
 )
-\tipaTiiicode=\count313
+\tipaTiiicode=\count315
 \tipasavetokens=\toks23
 \tipachecktokens=\toks24
 LaTeX Encoding Info:    Redeclaring text command \nobreakspace (encoding TU) on
@@ -601,24 +602,24 @@ LaTeX Encoding Info:    Redeclaring text command \hbar (encoding TU) on input l
 ine 3636.
 LaTeX Encoding Info:    Redeclaring text command \textaolig (encoding TU) on in
 put line 3729.
-) (F:\MiKTex\tex/latex/xltxtra\xltxtra.sty
+) (D:\miktex\tex/latex/xltxtra\xltxtra.sty
 Package: xltxtra 2018/12/31 v0.7 Improvements for the "XeLaTeX" format
 
-(F:\MiKTex\tex/generic/iftex\ifluatex.sty
+(D:\miktex\tex/generic/iftex\ifluatex.sty
 Package: ifluatex 2019/10/25 v1.5 ifluatex legacy package. Use iftex instead.
 
-(F:\MiKTex\tex/generic/iftex\iftex.sty
+(D:\miktex\tex/generic/iftex\iftex.sty
 Package: iftex 2024/12/12 v1.0g TeX engine tests
 ))
-(F:\MiKTex\tex/generic/iftex\ifxetex.sty
+(D:\miktex\tex/generic/iftex\ifxetex.sty
 Package: ifxetex 2019/10/25 v0.7 ifxetex legacy package. Use iftex instead.
 )
-(F:\MiKTex\tex/latex/realscripts\realscripts.sty
+(D:\miktex\tex/latex/realscripts\realscripts.sty
 Package: realscripts 2016/02/13 v0.3d Access OpenType subscripts and superscrip
 ts
-\subsupersep=\dimen188
+\subsupersep=\dimen190
 )
-(F:\MiKTex\tex/latex/metalogo\metalogo.sty
+(D:\miktex\tex/latex/metalogo\metalogo.sty
 Package: metalogo 2010/05/29 v0.12 Extended TeX logo macros
 \xl@everylogo=\toks25
 \xl@@everylogo=\toks26
@@ -631,180 +632,174 @@ LaTeX Info: Redefining \LaTeXe on input line 219.
 \l__xetex_show_hyphens_final_box=\box63
 \g__xetex_show_hyphens_word_box=\box64
 )
-(F:\MiKTex\tex/latex/titlesec\titlesec.sty
+(D:\miktex\tex/latex/titlesec\titlesec.sty
 Package: titlesec 2025/01/04 v2.17 Sectioning titles
 \ttl@box=\box65
 \beforetitleunit=\skip75
 \aftertitleunit=\skip76
-\ttl@plus=\dimen189
-\ttl@minus=\dimen190
+\ttl@plus=\dimen191
+\ttl@minus=\dimen192
 \ttl@toksa=\toks27
-\titlewidth=\dimen191
-\titlewidthlast=\dimen192
-\titlewidthfirst=\dimen193
+\titlewidth=\dimen193
+\titlewidthlast=\dimen194
+\titlewidthfirst=\dimen195
 )
-(F:\MiKTex\tex/latex/titlesec\titletoc.sty
+(D:\miktex\tex/latex/titlesec\titletoc.sty
 Package: titletoc 2025/01/04 v2.17 TOC entries
-\ttl@leftsep=\dimen194
+\ttl@leftsep=\dimen196
 )
-(F:\MiKTex\tex/latex/appendix\appendix.sty
+(D:\miktex\tex/latex/appendix\appendix.sty
 Package: appendix 2020/02/08 v1.2c extra appendix facilities
-\c@@pps=\count314
-\c@@ppsavesec=\count315
-\c@@ppsaveapp=\count316
+\c@@pps=\count316
+\c@@ppsavesec=\count317
+\c@@ppsaveapp=\count318
 )
-(F:\MiKTex\tex/latex/geometry\geometry.sty
+(D:\miktex\tex/latex/geometry\geometry.sty
 Package: geometry 2026/03/07 v6.0 Page Geometry
 
-(F:\MiKTex\tex/generic/iftex\ifvtex.sty
+(D:\miktex\tex/generic/iftex\ifvtex.sty
 Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
 )
-\Gm@cnth=\count317
-\Gm@cntv=\count318
-\c@Gm@tempcnt=\count319
-\Gm@bindingoffset=\dimen195
-\Gm@wd@mp=\dimen196
-\Gm@odd@mp=\dimen197
-\Gm@even@mp=\dimen198
-\Gm@layoutwidth=\dimen199
-\Gm@layoutheight=\dimen256
-\Gm@layouthoffset=\dimen257
-\Gm@layoutvoffset=\dimen258
+\Gm@cnth=\count319
+\Gm@cntv=\count320
+\c@Gm@tempcnt=\count321
+\Gm@bindingoffset=\dimen197
+\Gm@wd@mp=\dimen198
+\Gm@odd@mp=\dimen199
+\Gm@even@mp=\dimen256
+\Gm@layoutwidth=\dimen257
+\Gm@layoutheight=\dimen258
+\Gm@layouthoffset=\dimen259
+\Gm@layoutvoffset=\dimen260
 \Gm@dimlist=\toks28
 
-(F:\MiKTex\tex/latex/geometry\geometry.cfg)) (F:\MiKTex\tex/latex/cite\cite.sty
+(D:\miktex\tex/latex/geometry\geometry.cfg)) (D:\miktex\tex/latex/cite\cite.sty
 LaTeX Info: Redefining \cite on input line 302.
 LaTeX Info: Redefining \nocite on input line 332.
 Package: cite 2015/02/27  v 5.5
-) (F:\MiKTex\tex/latex/listings\listings.sty
-\lst@mode=\count320
+) (D:\miktex\tex/latex/listings\listings.sty
+\lst@mode=\count322
 \lst@gtempboxa=\box66
 \lst@token=\toks29
-\lst@length=\count321
-\lst@currlwidth=\dimen259
-\lst@column=\count322
-\lst@pos=\count323
-\lst@lostspace=\dimen260
-\lst@width=\dimen261
-\lst@newlines=\count324
-\lst@lineno=\count325
-\lst@maxwidth=\dimen262
+\lst@length=\count323
+\lst@currlwidth=\dimen261
+\lst@column=\count324
+\lst@pos=\count325
+\lst@lostspace=\dimen262
+\lst@width=\dimen263
+\lst@newlines=\count326
+\lst@lineno=\count327
+\lst@maxwidth=\dimen264
 
-(F:\MiKTex\tex/latex/listings\lstpatch.sty
+(D:\miktex\tex/latex/listings\lstpatch.sty
 File: lstpatch.sty 2025/11/14 1.11b (Carsten Heinz)
 )
-(F:\MiKTex\tex/latex/listings\lstmisc.sty
+(D:\miktex\tex/latex/listings\lstmisc.sty
 File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
-\c@lstnumber=\count326
-\lst@skipnumbers=\count327
+\c@lstnumber=\count328
+\lst@skipnumbers=\count329
 \lst@framebox=\box67
 )
-(F:\MiKTex\tex/latex/listings\listings.cfg
+(D:\miktex\tex/latex/listings\listings.cfg
 File: listings.cfg 2025/11/14 1.11b listings configuration
 ))
 Package: listings 2025/11/14 1.11b (Carsten Heinz)
 
-(F:\MiKTex\tex/xelatex/xecjk\xeCJK-listings.sty
+(D:\miktex\tex/xelatex/xecjk\xeCJK-listings.sty
 Package: xeCJK-listings 2022/08/05 v3.9.1 xeCJK patch file for listings
-\l__xeCJK_listings_max_char_int=\count328
-\l__xeCJK_listings_flag_int=\count329
+\l__xeCJK_listings_max_char_int=\count330
+\l__xeCJK_listings_flag_int=\count331
 )
-==> First Aid for listings.sty no longer applied!
-    Expected:
-        2024/09/23 1.10c (Carsten Heinz)
-    but found:
-        2025/11/14 1.11b (Carsten Heinz)
-    so I'm assuming it got fixed.
-(F:\MiKTex\tex/latex/booktabs\booktabs.sty
+(D:\miktex\tex/latex/booktabs\booktabs.sty
 Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
-\heavyrulewidth=\dimen263
-\lightrulewidth=\dimen264
-\cmidrulewidth=\dimen265
-\belowrulesep=\dimen266
-\belowbottomsep=\dimen267
-\aboverulesep=\dimen268
-\abovetopsep=\dimen269
-\cmidrulesep=\dimen270
-\cmidrulekern=\dimen271
-\defaultaddspace=\dimen272
-\@cmidla=\count330
-\@cmidlb=\count331
-\@aboverulesep=\dimen273
-\@belowrulesep=\dimen274
-\@thisruleclass=\count332
-\@lastruleclass=\count333
-\@thisrulewidth=\dimen275
+\heavyrulewidth=\dimen265
+\lightrulewidth=\dimen266
+\cmidrulewidth=\dimen267
+\belowrulesep=\dimen268
+\belowbottomsep=\dimen269
+\aboverulesep=\dimen270
+\abovetopsep=\dimen271
+\cmidrulesep=\dimen272
+\cmidrulekern=\dimen273
+\defaultaddspace=\dimen274
+\@cmidla=\count332
+\@cmidlb=\count333
+\@aboverulesep=\dimen275
+\@belowrulesep=\dimen276
+\@thisruleclass=\count334
+\@lastruleclass=\count335
+\@thisrulewidth=\dimen277
 )
-(F:\MiKTex\tex/latex/hyperref\hyperref.sty
-Package: hyperref 2025-07-12 v7.01o Hypertext links for LaTeX
+(D:\miktex\tex/latex/hyperref\hyperref.sty
+Package: hyperref 2026-04-24 v7.01q Hypertext links for LaTeX
 
-(F:\MiKTex\tex/latex/kvsetkeys\kvsetkeys.sty
+(D:\miktex\tex/latex/kvsetkeys\kvsetkeys.sty
 Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
 )
-(F:\MiKTex\tex/generic/kvdefinekeys\kvdefinekeys.sty
+(D:\miktex\tex/generic/kvdefinekeys\kvdefinekeys.sty
 Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
 )
-(F:\MiKTex\tex/generic/pdfescape\pdfescape.sty
+(D:\miktex\tex/generic/pdfescape\pdfescape.sty
 Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
 
-(F:\MiKTex\tex/generic/ltxcmds\ltxcmds.sty
+(D:\miktex\tex/generic/ltxcmds\ltxcmds.sty
 Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
 )
-(F:\MiKTex\tex/generic/pdftexcmds\pdftexcmds.sty
+(D:\miktex\tex/generic/pdftexcmds\pdftexcmds.sty
 Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
 )
 
-(F:\MiKTex\tex/generic/infwarerr\infwarerr.sty
+(D:\miktex\tex/generic/infwarerr\infwarerr.sty
 Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
 )
 Package pdftexcmds Info: \pdf@primitive is available.
 Package pdftexcmds Info: \pdf@ifprimitive is available.
 Package pdftexcmds Info: \pdfdraftmode not found.
 ))
-(F:\MiKTex\tex/latex/hycolor\hycolor.sty
+(D:\miktex\tex/latex/hycolor\hycolor.sty
 Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
 )
-(F:\MiKTex\tex/latex/hyperref\nameref.sty
-Package: nameref 2025-06-21 v2.57 Cross-referencing by name of section
+(D:\miktex\tex/latex/hyperref\nameref.sty
+Package: nameref 2026-01-29 v2.58 Cross-referencing by name of section
 
-(F:\MiKTex\tex/latex/refcount\refcount.sty
+(D:\miktex\tex/latex/refcount\refcount.sty
 Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
 )
-(F:\MiKTex\tex/generic/gettitlestring\gettitlestring.sty
+(D:\miktex\tex/generic/gettitlestring\gettitlestring.sty
 Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
 
-(F:\MiKTex\tex/latex/kvoptions\kvoptions.sty
+(D:\miktex\tex/latex/kvoptions\kvoptions.sty
 Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
 ))
-\c@section@level=\count334
+\c@section@level=\count336
 )
-(F:\MiKTex\tex/latex/etoolbox\etoolbox.sty
+(D:\miktex\tex/latex/etoolbox\etoolbox.sty
 Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
-\etb@tempcnta=\count335
+\etb@tempcnta=\count337
 )
-(F:\MiKTex\tex/generic/stringenc\stringenc.sty
+(D:\miktex\tex/generic/stringenc\stringenc.sty
 Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
 )
 )
-\@linkdim=\dimen276
-\Hy@linkcounter=\count336
-\Hy@pagecounter=\count337
+\@linkdim=\dimen278
+\Hy@linkcounter=\count338
+\Hy@pagecounter=\count339
 
-(F:\MiKTex\tex/latex/hyperref\pd1enc.def
-File: pd1enc.def 2025-07-12 v7.01o Hyperref: PDFDocEncoding definition (HO)
+(D:\miktex\tex/latex/hyperref\pd1enc.def
+File: pd1enc.def 2026-04-24 v7.01q Hyperref: PDFDocEncoding definition (HO)
 )
-(F:\MiKTex\tex/generic/intcalc\intcalc.sty
+(D:\miktex\tex/generic/intcalc\intcalc.sty
 Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
 )
-\Hy@SavedSpaceFactor=\count338
+\Hy@SavedSpaceFactor=\count340
 
-(F:\MiKTex\tex/latex/hyperref\puenc.def
-File: puenc.def 2025-07-12 v7.01o Hyperref: PDF Unicode definition (HO)
+(D:\miktex\tex/latex/hyperref\puenc.def
+File: puenc.def 2026-04-24 v7.01q Hyperref: PDF Unicode definition (HO)
 
-(F:\MiKTex\tex/latex/greek-fontenc\puenc-greek.def
+(D:\miktex\tex/latex/greek-fontenc\puenc-greek.def
 File: puenc-greek.def 2023-09-12 2.5 Greek LICRs for PDF strings
 
-(F:\MiKTex\tex/latex/greek-fontenc\greek-fontenc.def
+(D:\miktex\tex/latex/greek-fontenc\greek-fontenc.def
 File: greek-fontenc.def 2023-09-12 2.5 Common Greek font encoding definitions
 )
 LaTeX Encoding Info:    Redeclaring text command \textmu (encoding PU) on input
@@ -813,57 +808,57 @@ LaTeX Encoding Info:    Redeclaring text command \textmu (encoding PU) on input
 LaTeX Encoding Info:    Redeclaring text command \textohm (encoding PU) on inpu
 t line 1176.
 )
-Package hyperref Info: Option `unicode' set `true' on input line 4066.
-Package hyperref Info: Hyper figures OFF on input line 4195.
-Package hyperref Info: Link nesting OFF on input line 4200.
-Package hyperref Info: Hyper index ON on input line 4203.
-Package hyperref Info: Plain pages OFF on input line 4210.
-Package hyperref Info: Backreferencing OFF on input line 4215.
+Package hyperref Info: Option `unicode' set `true' on input line 4070.
+Package hyperref Info: Hyper figures OFF on input line 4199.
+Package hyperref Info: Link nesting OFF on input line 4204.
+Package hyperref Info: Hyper index ON on input line 4207.
+Package hyperref Info: Plain pages OFF on input line 4214.
+Package hyperref Info: Backreferencing OFF on input line 4219.
 Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
-Package hyperref Info: Bookmarks ON on input line 4462.
-\c@Hy@tempcnt=\count339
+Package hyperref Info: Bookmarks ON on input line 4466.
+\c@Hy@tempcnt=\count341
 
-(F:\MiKTex\tex/latex/url\url.sty
+(D:\miktex\tex/latex/url\url.sty
 \Urlmuskip=\muskip17
 Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 )
-LaTeX Info: Redefining \url on input line 4801.
-\XeTeXLinkMargin=\dimen277
- (F:\MiKTex\tex/generic/bitset\bitset.sty
+LaTeX Info: Redefining \url on input line 4805.
+\XeTeXLinkMargin=\dimen279
+ (D:\miktex\tex/generic/bitset\bitset.sty
 Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
 
-(F:\MiKTex\tex/generic/bigintcalc\bigintcalc.sty
+(D:\miktex\tex/generic/bigintcalc\bigintcalc.sty
 Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
 )
 ))
-\Fld@menulength=\count340
-\Field@Width=\dimen278
-\Fld@charsize=\dimen279
-Package hyperref Info: Hyper figures OFF on input line 6078.
-Package hyperref Info: Link nesting OFF on input line 6083.
-Package hyperref Info: Hyper index ON on input line 6086.
-Package hyperref Info: backreferencing OFF on input line 6093.
-Package hyperref Info: Link coloring OFF on input line 6098.
-Package hyperref Info: Link coloring with OCG OFF on input line 6103.
-Package hyperref Info: PDF/A mode OFF on input line 6108.
-\Hy@abspage=\count341
-\c@Item=\count342
-\c@Hfootnote=\count343
+\Fld@menulength=\count342
+\Field@Width=\dimen280
+\Fld@charsize=\dimen281
+Package hyperref Info: Hyper figures OFF on input line 6091.
+Package hyperref Info: Link nesting OFF on input line 6096.
+Package hyperref Info: Hyper index ON on input line 6099.
+Package hyperref Info: backreferencing OFF on input line 6106.
+Package hyperref Info: Link coloring OFF on input line 6111.
+Package hyperref Info: Link coloring with OCG OFF on input line 6116.
+Package hyperref Info: PDF/A mode OFF on input line 6121.
+\Hy@abspage=\count343
+\c@Item=\count344
+\c@Hfootnote=\count345
 )
 Package hyperref Info: Driver (autodetected): hxetex.
 
-(F:\MiKTex\tex/latex/hyperref\hxetex.def
-File: hxetex.def 2025-07-12 v7.01o Hyperref driver for XeTeX
+(D:\miktex\tex/latex/hyperref\hxetex.def
+File: hxetex.def 2026-04-24 v7.01q Hyperref driver for XeTeX
 \pdfm@box=\box68
-\c@Hy@AnnotLevel=\count344
-\HyField@AnnotCount=\count345
-\Fld@listcount=\count346
-\c@bookmark@seq@number=\count347
+\c@Hy@AnnotLevel=\count346
+\HyField@AnnotCount=\count347
+\Fld@listcount=\count348
+\c@bookmark@seq@number=\count349
 
-(F:\MiKTex\tex/latex/rerunfilecheck\rerunfilecheck.sty
+(D:\miktex\tex/latex/rerunfilecheck\rerunfilecheck.sty
 Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
 
-(F:\MiKTex\tex/generic/uniquecounter\uniquecounter.sty
+(D:\miktex\tex/generic/uniquecounter\uniquecounter.sty
 Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
 )
 Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
@@ -871,15 +866,15 @@ Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 )
 \Hy@SectionHShift=\skip77
 )
-(F:\MiKTex\tex/latex/xcolor\xcolor.sty
+(D:\miktex\tex/latex/xcolor\xcolor.sty
 Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
 
-(F:\MiKTex\tex/latex/graphics-cfg\color.cfg
+(D:\miktex\tex/latex/graphics-cfg\color.cfg
 File: color.cfg 2016/01/02 v1.6 sample color configuration
 )
 Package xcolor Info: Driver file: xetex.def on input line 274.
 
-(F:\MiKTex\tex/latex/graphics\mathcolor.ltx)
+(D:\miktex\tex/latex/graphics\mathcolor.ltx)
 Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
 Package xcolor Info: Model `RGB' extended on input line 1365.
 Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
@@ -904,13 +899,13 @@ LaTeX Font Info:    No file TUpcr.fd. on input line 230.
 LaTeX Font Warning: Font shape `TU/pcr/m/n' undefined
 (Font)              using `TU/lmr/m/n' instead on input line 230.
 
-) (F:\MiKTex\tex/xelatex/xecjk\xunicode-addon.sty
+) (D:\miktex\tex/xelatex/xecjk\xunicode-addon.sty
 Package: xunicode-addon 2022/08/05 v3.9.1 addon file for xunicode
 \l__xunadd_tmp_coffin=\box70
 \l__xunadd_circle_coffin=\box71
-\l_xunadd_slot_int=\count348
+\l_xunadd_slot_int=\count350
 )
-(F:\MiKTex\tex/xelatex/xunicode\xunicode.sty
+(D:\miktex\tex/xelatex/xunicode\xunicode.sty
 File: xunicode.sty 2011/09/09 v0.981 provides access to latin accents and many 
 other characters in Unicode lower plane
 
@@ -2569,7 +2564,7 @@ LaTeX Encoding Info:    Redeclaring text command \textcapitalsaltillo (encoding
  TU) on input line 3756.
 LaTeX Encoding Info:    Redeclaring text command \textsaltillo (encoding TU) on
  input line 3757.
-) (F:\MiKTex\tex/xelatex/xecjk\xunicode-extra.def
+) (D:\miktex\tex/xelatex/xecjk\xunicode-extra.def
 File: xunicode-extra.def 2022/08/05 v3.9.1 extra definition for xunicode
 LaTeX Encoding Info:    Redeclaring text command \textsuperscript (encoding TU)
  on input line 37.
@@ -2756,7 +2751,7 @@ LaTeX Font Info:    ... okay on input line 92.
 LaTeX Font Info:    Checking defaults for T3/cmr/m/n on input line 92.
 LaTeX Font Info:    Trying to load font information for T3+cmr on input line 92
 .
- (F:\MiKTex\tex/latex/tipa\t3cmr.fd
+ (D:\miktex\tex/latex/tipa\t3cmr.fd
 File: t3cmr.fd 2001/12/31 TIPA font definitions
 )
 LaTeX Font Info:    ... okay on input line 92.
@@ -2857,7 +2852,7 @@ LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-\c@lstlisting=\count349
+\c@lstlisting=\count351
 Package hyperref Info: Link coloring OFF on input line 92.
 (labx.out) (labx.out)
 \@outlinefile=\write3
@@ -3073,10 +3068,10 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[2] (F:\MiKTex\tex/latex/listings\lstlang1.sty
+[2] (D:\miktex\tex/latex/listings\lstlang1.sty
 File: lstlang1.sty 2025/11/14 1.11b listings language file
 )
-(F:\MiKTex\tex/latex/listings\lstlang1.sty
+(D:\miktex\tex/latex/listings\lstlang1.sty
 File: lstlang1.sty 2025/11/14 1.11b listings language file
 )
 Overfull \hbox (243.38179pt too wide) in paragraph at lines 206--207
@@ -3140,7 +3135,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[8] (F:\MiKTex\tex/latex/listings\lstlang1.sty
+[8] (D:\miktex\tex/latex/listings\lstlang1.sty
 File: lstlang1.sty 2025/11/14 1.11b listings language file
 )
 
@@ -3319,17 +3314,11 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[24
-
-]
-Underfull \hbox (badness 10000) in paragraph at lines 741--742
-[]|\TU/SimSun(0)/m/n/12 包 括 \TU/pcr/m/n/12 cpu_rate\TU/SimSun(0)/m/n/12 、| \TU/
-pcr/m/n/12 mem-
- []
-
-
-Underfull \hbox (badness 3219) in paragraph at lines 743--744
-[]|\TU/SimSun(0)/m/n/12 将 连 续 指 标 转 化 为 \TU/pcr/m/n/12 metric <=
+[24]
+Overfull \hbox (17.31715pt too wide) in paragraph at lines 767--768
+[]\TU/SimSun(1)/m/n/12.045 实 验 结 论：| \TU/pcr/m/n/12.045 MARINA \TU/SimSun(1)/m/
+n/12.045 可 精 准 识 别 故 障 \TU/pcr/m/n/12.045 Pod\TU/SimSun(1)/m/n/12.045 ，|  通 过 指
+ 标 关 联 度 完 成 根 因 指 标 定 位，|  与 \TU/pcr/m/n/12.045 ChaosMesh
  []
 
 
@@ -3340,12 +3329,6 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
 [25]
-Overfull \hbox (46.53015pt too wide) in paragraph at lines 776--777
-\TU/SimSun(1)/m/n/12.045 为 了 避 免 数 据 泄 漏，|  本 次 复 现 显 式 排 除 了 \TU/pcr/m/n/12.04
-5 seconds_from_fault_start\TU/SimSun(1)/m/n/12.045 、| \TU/pcr/m/n/12.045 second
-s_from_experiment_start\TU/SimSun(1)/m/n/12.045 、|
- []
-
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
@@ -3353,7 +3336,19 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[26]
+[26
+
+]
+Underfull \hbox (badness 10000) in paragraph at lines 814--815
+[]|\TU/SimSun(0)/m/n/12 包 括 \TU/pcr/m/n/12 cpu_rate\TU/SimSun(0)/m/n/12 、| \TU/
+pcr/m/n/12 mem-
+ []
+
+
+Underfull \hbox (badness 3219) in paragraph at lines 816--817
+[]|\TU/SimSun(0)/m/n/12 将 连 续 指 标 转 化 为 \TU/pcr/m/n/12 metric <=
+ []
+
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
@@ -3362,28 +3357,10 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
 [27]
-Underfull \hbox (badness 6961) in paragraph at lines 845--846
-[]|\TU/SimSun(0)/m/n/12 用 于 定 位 最 可 疑 的 根 因 服 务 及
- []
-
-
-Underfull \hbox (badness 1527) in paragraph at lines 862--863
-[]|\TU/SimSun(0)/m/n/12 判 断 异 常 从 何 时 开 始 显 著
- []
-
-
-Underfull \hbox (badness 1527) in paragraph at lines 863--864
-[]|\TU/SimSun(0)/m/n/12 减 少 极 端 值 对 异 常 评 分 的
- []
-
-
-Underfull \hbox (badness 1527) in paragraph at lines 864--865
-[]|\TU/SimSun(0)/m/n/12 得 到 每 个 服 务 的 根 因 可 疑
- []
-
-
-Underfull \hbox (badness 1527) in paragraph at lines 865--866
-[]|\TU/SimSun(0)/m/n/12 评 价 真 实 根 因 是 否 排 在 前
+Overfull \hbox (46.53015pt too wide) in paragraph at lines 849--850
+\TU/SimSun(1)/m/n/12.045 为 了 避 免 数 据 泄 漏，|  本 次 复 现 显 式 排 除 了 \TU/pcr/m/n/12.04
+5 seconds_from_fault_start\TU/SimSun(1)/m/n/12.045 、| \TU/pcr/m/n/12.045 second
+s_from_experiment_start\TU/SimSun(1)/m/n/12.045 、|
  []
 
 
@@ -3402,23 +3379,28 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
 [29]
-Underfull \hbox (badness 2503) in paragraph at lines 908--909
-[]|\TU/SimSun(0)/m/n/12 算 法 更 容 易 捕 捉 一 致 的
+Underfull \hbox (badness 6961) in paragraph at lines 918--919
+[]|\TU/SimSun(0)/m/n/12 用 于 定 位 最 可 疑 的 根 因 服 务 及
  []
 
 
-Underfull \hbox (badness 2503) in paragraph at lines 909--910
-[]|\TU/SimSun(0)/m/n/12 正 常 窗 口 与 故 障 窗 口 边
+Underfull \hbox (badness 1527) in paragraph at lines 935--936
+[]|\TU/SimSun(0)/m/n/12 判 断 异 常 从 何 时 开 始 显 著
  []
 
 
-Underfull \hbox (badness 2503) in paragraph at lines 910--911
-[]|\TU/SimSun(0)/m/n/12 根 因 服 务 异 常 分 数 更 容
+Underfull \hbox (badness 1527) in paragraph at lines 936--937
+[]|\TU/SimSun(0)/m/n/12 减 少 极 端 值 对 异 常 评 分 的
  []
 
 
-Underfull \hbox (badness 2293) in paragraph at lines 911--911
-[]|\TU/SimSun(0)/m/n/12 候 选 服 务 规 模 有
+Underfull \hbox (badness 1527) in paragraph at lines 937--938
+[]|\TU/SimSun(0)/m/n/12 得 到 每 个 服 务 的 根 因 可 疑
+ []
+
+
+Underfull \hbox (badness 1527) in paragraph at lines 938--939
+[]|\TU/SimSun(0)/m/n/12 评 价 真 实 根 因 是 否 排 在 前
  []
 
 
@@ -3429,32 +3411,67 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
 [30]
-Underfull \hbox (badness 10000) in paragraph at lines 929--929
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[31]
+Underfull \hbox (badness 2503) in paragraph at lines 981--982
+[]|\TU/SimSun(0)/m/n/12 算 法 更 容 易 捕 捉 一 致 的
+ []
+
+
+Underfull \hbox (badness 2503) in paragraph at lines 982--983
+[]|\TU/SimSun(0)/m/n/12 正 常 窗 口 与 故 障 窗 口 边
+ []
+
+
+Underfull \hbox (badness 2503) in paragraph at lines 983--984
+[]|\TU/SimSun(0)/m/n/12 根 因 服 务 异 常 分 数 更 容
+ []
+
+
+Underfull \hbox (badness 2293) in paragraph at lines 984--984
+[]|\TU/SimSun(0)/m/n/12 候 选 服 务 规 模 有
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[32]
+Underfull \hbox (badness 10000) in paragraph at lines 1002--1002
 []|\TU/SimSun(0)/m/n/12 时 间 点 级 \TU/pcr/m/n/12 Pod
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 929--929
+Underfull \hbox (badness 10000) in paragraph at lines 1002--1002
 []|\TU/pcr/m/n/12 fault=1\TU/SimSun(0)/m/n/12 ，| \TU/pcr/m/n/12 base-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 929--929
+Underfull \hbox (badness 10000) in paragraph at lines 1002--1002
 \TU/pcr/m/n/12 line/recovery=0\TU/SimSun(0)/m/n/12 ；|
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 929--930
+Underfull \hbox (badness 10000) in paragraph at lines 1002--1003
 []|\TU/SimSun(0)/m/n/12 测 试 集
  []
 
 
-Underfull \hbox (badness 2293) in paragraph at lines 930--930
+Underfull \hbox (badness 2293) in paragraph at lines 1003--1003
 []|\TU/SimSun(0)/m/n/12 服 务 级 无 监 督 根
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 930--931
+Underfull \hbox (badness 10000) in paragraph at lines 1003--1004
 []|\TU/pcr/m/n/12 Top-1=90%\TU/SimSun(0)/m/n/12 ，|
  []
 
@@ -3465,7 +3482,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[31]
+[33]
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
@@ -3473,15 +3490,15 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[32]
-Underfull \hbox (badness 3260) in paragraph at lines 964--965
+[34]
+Underfull \hbox (badness 3260) in paragraph at lines 1037--1038
 []\TU/pcr/m/n/12.045 Weaveworks. SockShop: A Microservice Demo Application. []$
 [][][][][] [] [] [] [][][][][][] [] [][][] []
  []
 
 
 LaTeX Font Warning: Font shape `TU/ptm/m/it' undefined
-(Font)              using `TU/ptm/m/n' instead on input line 976.
+(Font)              using `TU/ptm/m/n' instead on input line 1049.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -3490,11 +3507,11 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[33
+[35
 
 ] (labx.aux)
  ***********
-LaTeX2e <2025-11-01>
+LaTeX2e <2026-06-01>
 L3 programming layer <2022/08/05>
  ***********
 
@@ -3502,15 +3519,15 @@ L3 programming layer <2022/08/05>
 LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
 Package rerunfilecheck Info: File `labx.out' has not changed.
-(rerunfilecheck)             Checksum: E6051120225B69FBBF347CD4B4CF38E3;7741.
+(rerunfilecheck)             Checksum: 89F7090D2C0CD87A9B9B33F02E3C3568;8858.
  ) 
 Here is how much of TeX's memory you used:
- 23642 strings out of 402987
- 475955 string characters out of 5455769
- 1098224 words of memory out of 5000000
- 52033 multiletter control sequences out of 15000+600000
+ 23714 strings out of 402628
+ 480185 string characters out of 5446358
+ 1094053 words of memory out of 5000000
+ 52463 multiletter control sequences out of 15000+600000
  636586 words of font info for 123 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 93i,12n,111p,414b,2166s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 93i,12n,111p,435b,2199s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on labx.pdf (37 pages).
+Output written on labx.pdf (39 pages).
